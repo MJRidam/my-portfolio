@@ -4,17 +4,18 @@
 
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Ridam's Portfolio</title>
         <script src="https://cdn.tailwindcss.com"></script>
     </head>
 
-    <body class="text-center bg-gray-950">
+    <body class="pb-24 text-center bg-gray-950">
        
         <main>
 
             <h1 class="text-blue-600 text-3xl font-bold p-5 hover:text-blue-500 transition italic">Contact Me:</h1>
             <p class="text-gray-300 text-xl p-5 font-semibold hover:text-gray-100 italic">If you have any questions or would like to get in touch, feel free to reach out on social media or send me an email! And if you want to see my GitHub profile, you can visit it anytime. Here is its link: </p>
-            <div class="flex flex-nowrap items-center justify-center gap-6">
+            <div class="flex flex-wrap items-center justify-center gap-6 pb-24">
                 <a href="https://www.facebook.com/ridam.bhattarai.798370/" target="_blank">
                     <img src="https://static.vecteezy.com/system/resources/previews/018/930/698/original/facebook-logo-facebook-icon-transparent-free-png.png" alt="Facebook"  class="w-20 h-20 object-contain rounded-full shadow-lg p-3" />   
                 </a>
@@ -28,20 +29,37 @@
                 </a>
                 
             </div>
-            <h2 class="text-gray-300 text-xl p-5 font-semibold hover:text-gray-100 italic">Click on the icons to visit my social media profiles and GitHub page! And lastly, I'd like to thank you for visiting my first website known as Ridam's Portfolio.</h2>
+            <h2 class="text-gray-300 text-xl p-5 font-semibold hover:text-gray-100 italic">Click on the icons to visit my social media profiles and GitHub page! This is my first website, and I hope you like it! And lastly, I'd like to thank you for visiting my first website known as Ridam's Portfolio.</h2>
         </main>
-        
+        <nav class="fixed bottom-0 left-0 w-full bg-gray-800 p-3 text-white" aria-label="Main navigation">
+            <button id="menu-button" type="button"
+                    class="mx-auto block rounded px-4 py-2 underline md:hidden"
+                    aria-expanded="false" aria-controls="mobile-menu">
+                Menu
+            </button>
+            <div id="mobile-menu"
+                 class="hidden flex-col gap-3 pt-3 md:flex md:flex-row md:flex-wrap md:justify-center md:gap-x-4 md:pt-0">
+                <a href="index.html" class="hover:text-gray-300 transition italic">Main</a>
+                <a href="projects.html" class="hover:text-gray-300 transition italic">Projects</a>
+                <a href="thoughts.html" class="hover:text-gray-300 transition italic">Thoughts</a>
+                <a href="about.html" class="hover:text-gray-300 transition italic">About</a>
+                <a href="hobbies.html" class="hover:text-gray-300 transition italic">Hobbies</a>
+                <a href="favorites.html" class="hover:text-gray-300 transition italic">Favorites</a>
+                <a href="goals.html" class="hover:text-gray-300 transition italic">Goals</a>
+                <a href="contact.html" class="text-blue-500 underline" aria-current="page">Contact</a>
+            </div>
+        </nav>
+
+        <script>
+            const menuButton = document.getElementById("menu-button");
+            const mobileMenu = document.getElementById("mobile-menu");
+
+            menuButton.addEventListener("click", () => {
+                const isOpen = !mobileMenu.classList.contains("hidden");
+
+                mobileMenu.classList.toggle("hidden");
+                menuButton.setAttribute("aria-expanded", String(!isOpen));
+            });
+        </script>
     </body>
-
-    <nav class="fixed bottom-0 left-0 w-full bg-gray-800 text-white p-4 flex justify-center space-x-4">
-			<a href="index.html" class="hover:text-gray-300 transition italic">Main</a>
-			<a href="projects.html" class="hover:text-gray-300 transition italic">Projects</a>
-            <a href="thoughts.html" class="hover:text-gray-300 transition italic">Thoughts</a>
-			<a href="about.html" class="hover:text-gray-300 transition italic">About</a>
-            <a href="hobbies.html" class="hover:text-gray-300 transition italic">Hobbies</a>
-            <a href="favorites.html" class="hover:text-gray-300 transition italic">Favorites</a>
-            <a href="goals.html" class="hover:text-gray-300 transition italic">Goals</a>
-			<a href="contact.html" class="text-blue-500 underline">Contact</a>
-		</nav>
-
 </html>

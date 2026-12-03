@@ -3,11 +3,12 @@
 <html>
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Ridam's Portfolio</title>
         <script src="https://cdn.tailwindcss.com"></script>
     </head>
 
-    <body class="text-center bg-gray-950">
+    <body class="pb-24 text-center bg-gray-950">
         
         <main>
             <h1 class="text-blue-600 text-3xl font-bold p-5 hover:text-blue-500 transition italic">My Projects:</h1>
@@ -20,18 +21,35 @@
                 </ul>
              </p>
         </main>
+ <nav class="fixed bottom-0 left-0 w-full bg-gray-800 p-3 text-white" aria-label="Main navigation">
+            <button id="menu-button" type="button"
+                    class="mx-auto block rounded px-4 py-2 underline md:hidden"
+                    aria-expanded="false" aria-controls="mobile-menu">
+                Menu
+            </button>
+            <div id="mobile-menu"
+                 class="hidden flex-col gap-3 pt-3 md:flex md:flex-row md:flex-wrap md:justify-center md:gap-x-4 md:pt-0">
+                <a href="index.html" class="hover:text-gray-300 transition italic">Main</a>
+                <a href="projects.html" class="text-blue-500 underline" aria-current="page">Projects</a>
+                <a href="thoughts.html" class="hover:text-gray-300 transition italic">Thoughts</a>
+                <a href="about.html" class="hover:text-gray-300 transition italic">About</a>
+                <a href="hobbies.html" class="hover:text-gray-300 transition italic">Hobbies</a>
+                <a href="favorites.html" class="hover:text-gray-300 transition italic">Favorites</a>
+                <a href="goals.html" class="hover:text-gray-300 transition italic">Goals</a>
+                <a href="contact.html" class="hover:text-gray-300 transition italic">Contact</a>
+            </div>
+        </nav>
 
+        <script>
+            const menuButton = document.getElementById("menu-button");
+            const mobileMenu = document.getElementById("mobile-menu");
+
+            menuButton.addEventListener("click", () => {
+                const isOpen = !mobileMenu.classList.contains("hidden");
+
+                mobileMenu.classList.toggle("hidden");
+                menuButton.setAttribute("aria-expanded", String(!isOpen));
+            });
+        </script>
     </body>
-
-		<nav class="fixed bottom-0 left-0 w-full bg-gray-800 text-white p-4 flex justify-center space-x-4">
-			<a href="index.html" class="hover:text-gray-300 transition italic">Main</a>
-			<a href="projects.html" class="text-blue-500 underline">Projects</a>
-            <a href="thoughts.html" class="hover:text-gray-300 transition italic">Thoughts</a>
-			<a href="about.html" class="hover:text-gray-300 transition italic">About</a>
-            <a href="hobbies.html" class="hover:text-gray-300 transition italic">Hobbies</a>
-            <a href="favorites.html" class="hover:text-gray-300 transition italic">Favorites</a>
-            <a href="goals.html" class="hover:text-gray-300 transition italic">Goals</a>
-			<a href="contact.html" class="hover:text-gray-300 transition italic">Contact</a>
-		</nav>
-
 </html>
