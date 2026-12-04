@@ -16,6 +16,7 @@
 - Contact
 - Each page contains short and simple information about me.
 - The website is simple amd easy to navigate through pages as you can just click on the text of page which takes you to another page.
+- There is a mobile version of this.
 - If you'd like to contact me, you can find my contact information on the website.
 Links
 - Project Website: https://mjridam.github.io/my-portfolio/
