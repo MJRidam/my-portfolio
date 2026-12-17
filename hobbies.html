@@ -39,16 +39,20 @@
             </div>
         </nav>
 
-        <script>
-            const menuButton = document.getElementById("menu-button");
-            const mobileMenu = document.getElementById("mobile-menu");
+       
+        <!-- Dark / Light Mode -->
+<button id="theme-toggle"
+        class="fixed top-4 right-4 z-50 rounded-lg bg-gray-800 px-4 py-2 text-white shadow-lg">
+    Light mode
+</button>
 
-            menuButton.addEventListener("click", () => {
-                const isOpen = !mobileMenu.classList.contains("hidden");
+<!-- Back to Top -->
+<button id="back-to-top"
+        class="hidden fixed bottom-24 right-5 z-50 rounded-full bg-blue-600 px-4 py-3 font-bold text-white shadow-lg hover:bg-blue-700">
+    ↑ Top
+</button>
 
-                mobileMenu.classList.toggle("hidden");
-                menuButton.setAttribute("aria-expanded", String(!isOpen));
-            });
-        </script>
+<!-- JavaScript -->
+<script src="script.js"></script>
     </body>
 </html>
