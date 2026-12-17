@@ -7,7 +7,41 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Ridam's Portfolio</title>
         <script src="https://cdn.tailwindcss.com"></script>
-    </head>
+         <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- Apply Cartoon Font -->
+    <style>
+        body, button, input, textarea, select {
+            font-family: 'Fredoka', sans-serif !important;
+        }
+        /* Cartoon cursor everywhere */
+html, body, body * {
+    cursor: url("cursor.svg") 6 3, auto !important;
+}
+
+/* Cartoon cursor on clickable elements */
+a, button, 
+[role="button"],
+input[type="button"],
+input[type="submit"],
+select,
+label {
+    cursor: url("cursor.svg") 6 3, pointer !important;
+}
+
+/* Normal text cursor in text fields */
+input[type="text"],
+input[type="email"],
+textarea {
+    cursor: text !important;
+}
+    </style>
+
+</head>
 
     <body class="pb-24 text-center bg-gray-950">
        
