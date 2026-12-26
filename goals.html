@@ -41,16 +41,18 @@ textarea {
     cursor: text !important;
 }
     </style>
-
+    <link rel="stylesheet" href="mini-game.css">
+    <link rel="stylesheet" href="personal-pages.css">
 </head>
 
-    <body class="pb-24 text-center bg-gray-950">
+    <body data-personal-page="goals" class="pb-24 text-center bg-gray-950">
        
         <main>
             <h1 class="text-blue-600 text-3xl font-bold p-5 hover:text-blue-500 transition italic">My Goals:</h1>
             <p class="text-gray-300 text-xl p-5 font-semibold hover:text-gray-100 italic">My goals are to become a good chess player, a good web developer, and a good drummer. I want to achieve these goals by practicing regularly, learning from my mistakes, and seeking help from others when needed. I also want to participate in tournaments and competitions to test my skills and improve myself.</p>
             <h1 class="text-blue-600 text-3xl font-bold p-5 hover:text-blue-500 transition italic">My Future Plans:</h1>
             <p class="text-gray-300 text-xl p-5 font-semibold hover:text-gray-100 italic">My future plans include continuing to develop my skills in web development and exploring new technologies and frameworks. I will also improve my chess skills and drumming skills which helps me become a better player in both fields.</p>
+            <section id="personal-interactive"></section>
         </main>
 
     <nav class="fixed bottom-0 left-0 w-full bg-gray-800 p-3 text-white" aria-label="Main navigation">
@@ -64,7 +66,6 @@ textarea {
                 <a href="index.html" class="hover:text-gray-300 transition italic">Main</a>
                 <a href="projects.html" class="hover:text-gray-300 transition italic">Projects</a>
                 <a href="thoughts.html" class="hover:text-gray-300 transition italic">Thoughts</a>
-                <a href="about.html" class="hover:text-gray-300 transition italic">About</a>
                 <a href="hobbies.html" class="hover:text-gray-300 transition italic">Hobbies</a>
                 <a href="favorites.html" class="hover:text-gray-300 transition italic">Favorites</a>
                 <a href="goals.html" class="text-blue-500 underline" aria-current="page">Goals</a>
@@ -86,5 +87,7 @@ textarea {
 
 <!-- JavaScript -->
 <script src="script.js"></script>
+<script src="mini-game.js"></script>
+<script src="personal-pages.js"></script>
     </body>
 </html>

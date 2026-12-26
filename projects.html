@@ -38,23 +38,261 @@ input[type="email"],
 textarea {
     cursor: text !important;
 }
-    </style>
 
+.project-filter {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background: #374151;
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+    transition: 0.2s;
+}
+
+.project-filter:hover {
+    background: #4b5563;
+    transform: translateY(-2px);
+}
+
+.project-filter[aria-pressed="true"] {
+    background: #2563eb;
+}
+
+.project-card {
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 16px;
+    padding: 24px;
+    color: white;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+}
+
+.project-card h2 {
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #d1d5db;
+    margin-bottom: 15px;
+}
+
+.project-tags {
+    color: #60a5fa;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.project-card summary {
+    color: #60a5fa;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.project-card details[open] summary {
+    margin-bottom: 15px;
+}
+
+.project-card a {
+    color: #60a5fa;
+    text-decoration: underline;
+}
+
+.project-card[hidden] {
+    display: none !important;
+}
+
+    </style>
+    <link rel="stylesheet" href="mini-game.css">
 </head>
 
     <body class="pb-24 text-center bg-gray-950">
         
-        <main>
-            <h1 class="text-blue-600 text-3xl font-bold p-5 hover:text-blue-500 transition italic">My Projects:</h1>
-            <p class="text-gray-300 text-xl font-semibold p-5 hover:text-gray-100 italic">So recently, I have been working on several exciting projects. One of them is a simple web application built with HTML, CSS, and JavaScript. Another project involves creating a basic Tic-Tac-Toe game using JavaScript. I am also exploring more advanced topics in web development and plan to build more complex applications in the future.</p>
-             <p class="text-blue-600 text-3xl font-bold p-5 hover:text-blue-500 transition italic">How I build this website:
-                <ul class="text-gray-300 text-xl font-semibold p-5 hover:text-gray-100 italic">
-                    <li>First, I learned the basics of HTML and CSS through online youtube tutorials and practice.</li>
-                    <li>Next, I designed the layout and structure of my website using HTML and TailWindCSS.</li>
-                    <li>Finally, I tested my website on different browsers and devices to ensure that it works correctly across all platforms.</li>
-                </ul>
-             </p>
-        </main>
+        
+<main class="max-w-6xl mx-auto px-5 py-10 pb-32">
+
+    <h1 class="text-blue-500 text-4xl font-bold p-5">
+        My Projects
+    </h1>
+
+    <p class="text-gray-300 text-lg mb-8">
+        Explore some things I've built. Choose a category
+        to discover my projects!
+    </p>
+
+    <!-- FILTER BUTTONS -->
+    <div id="project-filters"
+         class="flex flex-wrap justify-center gap-3 mb-10">
+
+        <button class="project-filter" data-filter="all"
+                aria-pressed="true">
+            All
+        </button>
+
+        <button class="project-filter" data-filter="game"
+                aria-pressed="false">
+            Games
+        </button>
+
+        <button class="project-filter" data-filter="web"
+                aria-pressed="false">
+            Web Apps
+        </button>
+
+        <button class="project-filter" data-filter="experiment"
+                aria-pressed="false">
+            Experiments
+        </button>
+
+        <button class="project-filter" data-filter="hardware"
+                aria-pressed="false">
+            Hardware
+        </button>
+
+    </div>
+
+    <!-- PROJECT CARDS -->
+    <section id="project-grid"
+             class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+
+        <!-- TIC TAC TOE -->
+        <article class="project-card" data-category="game">
+
+            <h2>🎮 Tic-Tac-Toe</h2>
+
+            <p>
+                A Tic-Tac-Toe game where you can play
+                against a friend or the computer.
+            </p>
+
+            <div class="project-tags">
+                HTML · CSS · JavaScript
+            </div>
+
+            <details>
+                <summary>Explore project</summary>
+
+                <p>
+                    This project includes computer difficulty
+                    options and two-player gameplay.
+                </p>
+
+                <a href="https://github.com/MJRidam/tic-tac-toe"
+                   target="_blank" rel="noopener noreferrer">
+                    View source code →
+                </a>
+            </details>
+
+        </article>
+
+
+        <!-- JOKES GENERATOR -->
+        <article class="project-card" data-category="web">
+
+            <h2>Jokes Generator</h2>
+
+            <p>
+                A website that generates jokes with
+                the click of a button.
+            </p>
+
+            <div class="project-tags">
+                JavaScript · HTML · CSS
+            </div>
+
+            <details>
+                <summary>Explore project</summary>
+
+                <p>
+                    A fun project focused on generating
+                    random jokes and adding interactive features.
+                </p>
+
+                <a href="https://github.com/MJRidam/Jokes-Generator"
+                   target="_blank" rel="noopener noreferrer">
+                    View source code →
+                </a>
+            </details>
+
+        </article>
+
+
+        <!-- ICEBERG -->
+        <article class="project-card" data-category="experiment">
+
+            <h2>Iceberg</h2>
+
+            <p>
+                An experimental website where visitors
+                scroll deeper and deeper into an iceberg.
+            </p>
+
+            <div class="project-tags">
+                HTML · CSS
+            </div>
+
+            <details>
+                <summary>Explore project</summary>
+
+                <p>
+                    The website reveals different levels
+                    as visitors scroll through it.
+                </p>
+
+                <a href="https://github.com/MJRidam/Iceberg"
+                   target="_blank" rel="noopener noreferrer">
+                    View source code →
+                </a>
+            </details>
+
+        </article>
+
+
+        <!-- MECHANICAL KEYBOARD -->
+        <article class="project-card" data-category="hardware">
+
+            <h2>Mechanical Keyboard</h2>
+
+            <p>
+                A custom 9-key macropad project with
+                individual functions for each key.
+            </p>
+
+            <div class="project-tags">
+                KiCad · OnShape · C++
+            </div>
+
+            <details>
+                <summary>Explore project</summary>
+
+                <p>
+                    The project includes a custom PCB,
+                    case design and programmable key functions.
+                </p>
+
+                <a href="https://github.com/MJRidam/Mechanical-keyboard"
+                   target="_blank" rel="noopener noreferrer">
+                    View source code →
+                </a>
+            </details>
+
+        </article>
+
+    </section>
+
+    <p id="no-projects" hidden
+       class="text-gray-400 mt-8">
+        No projects found in this category.
+    </p>
+
+</main>
+
  <nav class="fixed bottom-0 left-0 w-full bg-gray-800 p-3 text-white" aria-label="Main navigation">
             <button id="menu-button" type="button"
                     class="mx-auto block rounded px-4 py-2 underline md:hidden"
@@ -66,7 +304,6 @@ textarea {
                 <a href="index.html" class="hover:text-gray-300 transition italic">Main</a>
                 <a href="projects.html" class="text-blue-500 underline" aria-current="page">Projects</a>
                 <a href="thoughts.html" class="hover:text-gray-300 transition italic">Thoughts</a>
-                <a href="about.html" class="hover:text-gray-300 transition italic">About</a>
                 <a href="hobbies.html" class="hover:text-gray-300 transition italic">Hobbies</a>
                 <a href="favorites.html" class="hover:text-gray-300 transition italic">Favorites</a>
                 <a href="goals.html" class="hover:text-gray-300 transition italic">Goals</a>
@@ -89,5 +326,7 @@ textarea {
 
 <!-- JavaScript -->
 <script src="script.js"></script>
+<script src="mini-game.js"></script>
+<script src="projects.js"></script>
     </body>
 </html>

@@ -184,38 +184,6 @@ if (themeButton) {
     }
 
 
-    // ==================================
-    // 4. BACK TO TOP BUTTON
-    // ==================================
-
-    const backToTop = document.getElementById("back-to-top");
-
-    if (backToTop) {
-
-        function checkScroll() {
-
-            if (window.scrollY > 300) {
-                backToTop.classList.remove("hidden");
-            } else {
-                backToTop.classList.add("hidden");
-            }
-
-        }
-
-        window.addEventListener("scroll", checkScroll, {
-            passive: true
-        });
-
-        checkScroll();
-
-        backToTop.addEventListener("click", function () {
-
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
-
-        });
-    }
+    
 
 });
